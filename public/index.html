@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        AI Archaeologist of Civilization
+    </title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700&display=swap"
+        rel="stylesheet"
+    >
+
+</head>
+
+<body>
+
+    <!-- VOICE -->
+
+    <button id="voiceFloatingBtn">
+
+        🔊 Voice ON
+
+    </button>
+
+    <!-- DALI -->
+
+    <img
+        src="https://upload.wikimedia.org/wikipedia/en/e/e1/Dali_mask.png"
+        id="daliMask"
+    >
+
+    <!-- INTRO -->
+
+    <div id="introScreen">
+
+        <div class="intro-overlay"></div>
+
+        <div class="intro-content">
+
+            <h1 class="glow-title">
+                ARCHEON INTELLIGENCE SYSTEM
+            </h1>
+
+            <p id="bootText"></p>
+
+        </div>
+
+    </div>
+
+    <!-- LOADER -->
+
+    <div id="cinematicLoader">
+
+        <div class="loader-content">
+
+            <h2>
+                DECRYPTING CIVILIZATION ARCHIVES
+            </h2>
+
+            <div class="decrypt-bar">
+
+                <div id="decryptProgress"></div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- MAIN -->
+
+    <div id="mainApp" class="hidden">
+
+        <div class="overlay"></div>
+
+        <div class="scanner-line"></div>
+
+        <div class="particles"></div>
+
+        <!-- HERO -->
+
+        <section class="hero">
+
+            <div class="hero-badge">
+                ⚡ MULTI AGENT HISTORICAL INTELLIGENCE
+            </div>
+
+            <h1 class="main-title">
+                AI Archaeologist of Civilization
+            </h1>
+
+            <p class="subtitle">
+                Recovering Lost Human Knowledge...
+            </p>
+
+            <!-- SEARCH -->
+
+            <div class="search-box">
+
+                <input
+                    type="text"
+                    id="topicInput"
+                    placeholder="Explore civilizations, archaeology, internet history..."
+                >
+
+                <button id="generateBtn">
+                    Recover Archives
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- QUICK SEARCH -->
+
+        <section class="quick-search-section">
+
+            <h2>
+                🔥 Popular Intelligence Queries
+            </h2>
+
+            <div class="quick-search-grid">
+
+                <div
+                    class="quick-card"
+                    data-topic="Roman Empire"
+                >
+                    Roman Empire
+                </div>
+
+                <div
+                    class="quick-card"
+                    data-topic="Ancient Egypt"
+                >
+                    Ancient Egypt
+                </div>
+
+                <div
+                    class="quick-card"
+                    data-topic="Library of Alexandria"
+                >
+                    Library of Alexandria
+                </div>
+
+                <div
+                    class="quick-card"
+                    data-topic="Mongol Empire"
+                >
+                    Mongol Empire
+                </div>
+
+                <div
+                    class="quick-card"
+                    data-topic="Indus Valley Civilization"
+                >
+                    Indus Valley
+                </div>
+
+                <div
+                    class="quick-card"
+                    data-topic="What if Rome never collapsed?"
+                >
+                    Rome Never Collapsed
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- MAP -->
+
+        <section class="globe-section">
+
+            <h2 class="map-title">
+                🌍 ARCHEON Intelligence Globe
+            </h2>
+
+            <div class="globe-container">
+
+                <!-- MAP -->
+
+                <div class="globe">
+
+                    <button
+                        class="globe-marker egypt-marker"
+                        data-topic="Ancient Egypt"
+                        data-info="Civilization of pyramids and pharaohs."
+                    >
+                        Egypt
+                    </button>
+
+                    <button
+                        class="globe-marker rome-marker"
+                        data-topic="Roman Empire"
+                        data-info="One of history's greatest empires."
+                    >
+                        Rome
+                    </button>
+
+                    <button
+                        class="globe-marker alex-marker"
+                        data-topic="Library of Alexandria"
+                        data-info="Lost archive of knowledge."
+                    >
+                        Alexandria
+                    </button>
+
+                    <button
+                        class="globe-marker indus-marker"
+                        data-topic="Indus Valley Civilization"
+                        data-info="Advanced ancient urban civilization."
+                    >
+                        Indus
+                    </button>
+
+                    <button
+                        class="globe-marker mongol-marker"
+                        data-topic="Mongol Empire"
+                        data-info="Largest connected land empire."
+                    >
+                        Mongol
+                    </button>
+
+                </div>
+
+                <!-- INFO -->
+
+                <div id="globeInfoPanel">
+
+                    <h3 id="mapInfoTitle">
+                        Civilization Selected
+                    </h3>
+
+                    <p id="mapInfoText">
+                        Click civilization marker to recover intelligence.
+                    </p>
+
+                    <button id="exploreCivilizationBtn">
+                        Recover Archives
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- WHAT IF -->
+
+        <section class="whatif-section">
+
+            <h2>
+                🤯 Historical What-If Simulator
+            </h2>
+
+            <div class="whatif-grid">
+
+                <div
+                    class="whatif-card"
+                    data-topic="What if Rome never collapsed?"
+                >
+                    What if Rome never collapsed?
+                </div>
+
+                <div
+                    class="whatif-card"
+                    data-topic="What if the Library of Alexandria survived?"
+                >
+                    What if Alexandria survived?
+                </div>
+
+                <div
+                    class="whatif-card"
+                    data-topic="What if Mongol Empire ruled the modern world?"
+                >
+                    What if Mongols ruled today?
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- AGENTS -->
+
+        <section class="agents-section">
+
+            <h2>
+                🤖 ARCHEON Multi-Agent Intelligence System
+            </h2>
+
+            <div id="agentGrid"></div>
+
+        </section>
+
+
+
+<!-- LIVE TERMINAL -->
+
+<section class="live-terminal-section">
+
+    <h2>
+        🖥 Live Archaeological Intelligence Terminal
+    </h2>
+
+    <div class="terminal-box">
+
+        <div class="terminal-header">
+
+            <div class="terminal-dot red-dot"></div>
+
+            <div class="terminal-dot yellow-dot"></div>
+
+            <div class="terminal-dot green-dot"></div>
+
+            <div class="terminal-title">
+                ARCHEON_TERMINAL_v7.0
+            </div>
+
+        </div>
+
+        <div
+            class="terminal-body"
+            id="terminalBody"
+        ></div>
+
+    </div>
+
+    <div class="live-status">
+
+        <div class="status-pulse"></div>
+
+        <span>
+            LIVE CIVILIZATION RECOVERY ACTIVE
+        </span>
+
+    </div>
+
+</section>
+
+<!-- ALERT -->
+
+<div class="alert-box">
+
+    <h2>
+        🔴 HIGH PRIORITY INTELLIGENCE ALERT
+    </h2>
+
+    <p>
+        Ancient civilization archives indicate multiple lost knowledge systems remain undiscovered beneath historical ruins and digital archaeological layers.
+    </p>
+
+</div>
+
+        <!-- ANALYTICS -->
+
+        <section class="analytics-section">
+
+            <h2>
+                📊 Civilization Intelligence Dashboard
+            </h2>
+
+            <div id="analyticsGrid"></div>
+
+        </section>
+
+        <!-- ARTIFACTS -->
+
+        <section class="artifact-section">
+
+            <h2>
+                🏺 Artifact Intelligence Gallery
+            </h2>
+
+            <div id="artifactGallery"></div>
+
+        </section>
+
+        <!-- OUTPUT -->
+
+        <section class="output-section">
+
+            <div id="timelineContainer"></div>
+
+            <div id="result"></div>
+
+        </section>
+
+    </div>
+
+    <!-- MUSIC -->
+
+    <audio
+        id="bgMusic"
+        loop
+    >
+        <source
+            src="documentary.mp3"
+            type="audio/mpeg"
+        >
+    </audio>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>

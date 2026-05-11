@@ -1,0 +1,76 @@
+[
+  {
+    "name": "Roman Empire",
+    "region": "Europe",
+    "capital": "Rome",
+    "influence_score": 98,
+    "mystery_score": 40,
+    "innovation_score": 91,
+    "war_score": 95,
+    "description": "One of the most powerful empires in human history.",
+    "coordinates": {
+      "top": "40%",
+      "left": "52%"
+    }
+  },
+
+  {
+    "name": "Ancient Egypt",
+    "region": "Africa",
+    "capital": "Memphis",
+    "influence_score": 95,
+    "mystery_score": 98,
+    "innovation_score": 84,
+    "war_score": 70,
+    "description": "Civilization of pyramids, pharaohs, and ancient gods.",
+    "coordinates": {
+      "top": "55%",
+      "left": "58%"
+    }
+  },
+
+  {
+    "name": "Library of Alexandria",
+    "region": "Africa",
+    "capital": "Alexandria",
+    "influence_score": 99,
+    "mystery_score": 100,
+    "innovation_score": 97,
+    "war_score": 20,
+    "description": "Lost archive of ancient world knowledge.",
+    "coordinates": {
+      "top": "50%",
+      "left": "54%"
+    }
+  },
+
+  {
+    "name": "Indus Valley Civilization",
+    "region": "Asia",
+    "capital": "Harappa",
+    "influence_score": 90,
+    "mystery_score": 85,
+    "innovation_score": 88,
+    "war_score": 55,
+    "description": "Advanced urban civilization with mysterious disappearance.",
+    "coordinates": {
+      "top": "48%",
+      "left": "70%"
+    }
+  },
+
+  {
+    "name": "Mongol Empire",
+    "region": "Asia",
+    "capital": "Karakorum",
+    "influence_score": 94,
+    "mystery_score": 50,
+    "innovation_score": 65,
+    "war_score": 100,
+    "description": "Largest connected land empire ruled by Genghis Khan.",
+    "coordinates": {
+      "top": "28%",
+      "left": "74%"
+    }
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "civilization": "Roman Empire",
+    "artifacts": [
+      {
+        "name": "Roman Gladiator Helmet",
+        "image": "https://images.unsplash.com/photo-1599946347371-68eb71b16afc"
+      },
+      {
+        "name": "Roman Colosseum",
+        "image": "https://images.unsplash.com/photo-1552832230-c0197dd311b5"
+      }
+    ]
+  },
+
+  {
+    "civilization": "Ancient Egypt",
+    "artifacts": [
+      {
+        "name": "Great Pyramid of Giza",
+        "image": "https://images.unsplash.com/photo-1572252009286-268acec5ca0a"
+      },
+      {
+        "name": "Golden Pharaoh Mask",
+        "image": "https://images.unsplash.com/photo-1568322445389-f64ac2515020"
+      }
+    ]
+  },
+
+  {
+    "civilization": "Mongol Empire",
+    "artifacts": [
+      {
+        "name": "Mongol Armor",
+        "image": "https://images.unsplash.com/photo-1608889825271-9696287ab804"
+      },
+      {
+        "name": "Ancient Mongol Battlefield",
+        "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb"
+      }
+    ]
+  },
+
+  {
+    "civilization": "Library of Alexandria",
+    "artifacts": [
+      {
+        "name": "Ancient Scroll Archives",
+        "image": "https://images.unsplash.com/photo-1512820790803-83ca734da794"
+      },
+      {
+        "name": "Lost Knowledge Chamber",
+        "image": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f"
+      }
+    ]
+  }
+]

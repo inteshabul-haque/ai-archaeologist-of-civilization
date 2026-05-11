@@ -1,0 +1,36 @@
+[
+  {
+    "name": "Civilization Archaeologist",
+    "emoji": "🏺",
+    "speciality": "Ancient empires, archaeology, lost civilizations",
+    "status": "ACTIVE"
+  },
+
+  {
+    "name": "Mystery Investigation Agent",
+    "emoji": "🧠",
+    "speciality": "Historical mysteries and conspiracies",
+    "status": "ACTIVE"
+  },
+
+  {
+    "name": "Internet Archaeology Agent",
+    "emoji": "🌐",
+    "speciality": "Digital civilization and internet history",
+    "status": "ACTIVE"
+  },
+
+  {
+    "name": "War Strategy Intelligence Agent",
+    "emoji": "⚔️",
+    "speciality": "Wars, military intelligence, empire expansion",
+    "status": "ACTIVE"
+  },
+
+  {
+    "name": "What-If Simulation Agent",
+    "emoji": "⏳",
+    "speciality": "Alternate timeline simulations",
+    "status": "ACTIVE"
+  }
+]
