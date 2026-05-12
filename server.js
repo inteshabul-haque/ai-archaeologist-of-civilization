@@ -13,8 +13,14 @@ app.use(express.json());
 app.use(express.static(path.join(__dirname, "public")));
 
 const archaeologyRoute = require("./server/routes/archaeologyRoute");
+const civilizationDataRoute =
+    require("./server/routes/civilizationDataRoute");
 
 app.use("/api/archaeology", archaeologyRoute);
+app.use(
+    "/api/civilizations",
+    civilizationDataRoute
+);
 
 const PORT = process.env.PORT || 3000;
 
